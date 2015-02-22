@@ -46,7 +46,7 @@ Destructors are implemented as functions suffixed by _destroy:
 ```cpp
 void MYCLASS_destroy (struct MYCLASS *instance);
 ```
-The destructor must release all resources associated to it and cannot fail. Any aggregated objects must be also destroyed.
+The destructor must release all resources associated to it and cannot fail. Any aggregated objects must be also destroyed. *This is the only method allowed to free or realloc the instance pointer*
 
 ## Methods
 As constructors and destructors, methods are prefixed with class name and take the instance as their first argument:
