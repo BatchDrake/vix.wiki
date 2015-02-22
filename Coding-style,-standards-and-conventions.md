@@ -69,7 +69,7 @@ void MYCLASS_lock (struct MYCLASS *instance);
 void MYCLASS_unlock (struct MYCLASS *instance);
 ```
 
-Also, thread-unsafe method names must begin with two underscores. Thread-safe versions must be consistent with the thread-unsafe implementations and should be implemented as a simple function that locks, passes the argument and unlocks:
+Also, thread-unsafe method names must begin with two underscores. Thread-safe versions must be consistent with the thread-unsafe implementations and should be implemented as a simple function that locks the instance, passes the argument to the unsafe implementation, and unlocks it back:
 
 
 ```c
